@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 // this page governs the product.
 //
 // The boundary section is written for THIS product's actual failure mode, and it is not the // one the other sites have. Every other role agent fails quietly: a bad draft gets edited before // anyone outside sees it. This one writes to strangers under the customer's name and at volume, // so its failure is public, it lands on the customer's domain and reputation, and it can break // sending law rather than just being embarrassing. // // So this section says two things plainly: the customer is the sender and carries the compliance // obligations that come with that, and the agent will not fabricate the things that make cold // outreach convert (claimed customers, invented urgency, a mutual connection that does not // exist). Both mirror what is already enforced inside the product: the outbound rules and the // approval line are collected at setup in lib/salesIntake.ts, and the sales persona in // apolloclaw2 names deceptive claims, spam tactics and fake urgency as out of bounds. // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it.
-const EFFECTIVE = "September 6, 2026";
+const EFFECTIVE = "December 28, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -98,7 +98,7 @@ const SECTIONS: LegalSection[] = [
     blocks: [
       {
         kind: "prose",
-        text: `This site links out to Apollo Claw and to Cal.com for booking a call, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
+        text: `This site links out to Apollo Claw, where a call is booked on a calendar run by Cal.com, and may link to other third parties. Those services are run by other people under their own terms and privacy policies, and we are not responsible for their content or their handling of your information.`,
       },
     ],
   },
