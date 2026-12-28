@@ -5,11 +5,11 @@ export const SITE_NAME = "The Sales Agent";
 
 /** The one call to action, everywhere: "Book a Discovery Call". The self-serve "Build Your Agent"
  *  link was removed Dec 28 2026 (David: clients do not register and build online). */
-export const DISCOVERY_CALL_LINK = "https://cal.com/therealdaveo/apollo-claw";
+export const DISCOVERY_CALL_LINK = "https://cal.com/therealdaveo/dbdo-consultation";
 
 export const PARENT_SITE = "https://apolloclaw.ai";
 export const CONTACT_EMAIL = "hello@apolloclaw.ai";
-export const CONTACT_PHONE = "(917) 363-5487";
+export const CONTACT_PHONE = "516-814-9976";
 
 export const NAV_LINKS = [
   { label: "What It Does", href: "/how-it-works" },

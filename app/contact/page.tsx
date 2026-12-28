@@ -67,7 +67,7 @@ export default function Page() {
                 <p className="text-sm text-gray-600 leading-relaxed mb-4">
                   Roslyn Heights, New York. Every engagement is handled in-house.
                 </p>
-                <a href="tel:+19173635487" className="text-sm font-semibold text-brand hover:underline">
+                <a href="tel:+15168149976" className="text-sm font-semibold text-brand hover:underline">
                   {CONTACT_PHONE}
                 </a>
               </div>
