@@ -38,7 +38,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI sales support for founders, account executives, outbound teams and sales leaders. Prospect and account research, outreach drafting, call briefs and objection prep, follow-up cadences, proposals, and CRM hygiene.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",

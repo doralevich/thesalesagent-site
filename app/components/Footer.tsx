@@ -66,7 +66,7 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="tel:+19173635487" className="hover:text-brand transition">
+                <a href="tel:+15168149976" className="hover:text-brand transition">
                   {CONTACT_PHONE}
                 </a>
               </li>
