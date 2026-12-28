@@ -1,4 +1,4 @@
-import { BUILD_LINK, DEMO_LINK } from "@/lib/site";
+import { DISCOVERY_CALL_LINK } from "@/lib/site";
 
 // The hero: copy left, agent right. A blueprint grid that brightens toward the middle,
 // a soft brand-coloured glow behind the text, and the mascot floating on the right.
@@ -38,16 +38,13 @@ export function Hero({
           <p className="hero-punch">{punch}</p>
           <p className="hero-sub">{sub}</p>
           <div className="hero-ctas">
-            <a href={BUILD_LINK} className="btn-brand">
-              Build My Agent
-            </a>
             <a
-              href={DEMO_LINK}
+              href={DISCOVERY_CALL_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-outline"
+              className="btn-brand"
             >
-              Schedule a Consultation
+              Book a Discovery Call
             </a>
           </div>
         </div>

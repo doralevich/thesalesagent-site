@@ -142,7 +142,7 @@ export default function Page() {
 
         <ClosingCta
           heading="See What One Configured Around Your Business Looks Like"
-          body="Build your agent online in about fifteen minutes, or book a consultation and we will walk through exactly what it would do for your pipeline."
+          body="Book a discovery call and we will walk through exactly what it would do for your pipeline."
         />
       </main>
       <Footer />

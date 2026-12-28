@@ -43,10 +43,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It How You Win and Lose",
-    body: "What you sell, who buys it, who is a bad fit even when they want to buy, where deals stall, and who you lose to and why. Then the rules: how it may sound, and what always waits for your approval before it goes out. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "What you sell, who buys it, who is a bad fit even when they want to buy, where deals stall, and who you lose to and why. Then the rules: how it may sound, and what always waits for your approval before it goes out. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -134,7 +134,7 @@ export const FAQS = [
   },
   {
     q: "How long does setup take?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your offer, your ideal customer, your sales motion, where your deals stall, and the phrases that stay out of your name. Your agent is built from it and running as soon as you connect your CRM and inbox. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your offer, your ideal customer, your sales motion, where your deals stall, and the phrases that stay out of your name. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Does it replace an SDR?",
@@ -142,6 +142,6 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "You can build your agent online and see the price before you pay anything. For a deployment scoped to your CRM, your sales stack and your volume, book a consultation and we will give you a number.",
+    a: "It depends on your CRM, your sales stack and your volume. Book a discovery call and we will scope it with you.",
   },
 ];
