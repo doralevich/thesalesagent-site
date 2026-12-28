@@ -60,9 +60,7 @@ h3 {
 
 /* ---------------------------------------------------------------- buttons */
 
-.btn-brand,
-.btn-outline,
-.btn-ghost {
+.btn-brand {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -84,23 +82,6 @@ h3 {
 }
 .btn-brand:hover {
   filter: brightness(1.12);
-}
-.btn-outline {
-  background: transparent;
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-}
-.btn-outline:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: #fff;
-}
-.btn-ghost {
-  background: transparent;
-  color: var(--ink);
-  border: 1px solid rgba(26, 26, 26, 0.25);
-}
-.btn-ghost:hover {
-  background: rgba(26, 26, 26, 0.05);
 }
 .btn-sm {
   font-size: 12px;

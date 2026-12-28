@@ -1,10 +1,9 @@
-import { BUILD_LINK, DEMO_LINK } from "@/lib/site";
+import { DISCOVERY_CALL_LINK } from "@/lib/site";
 
-// Both paths, everywhere. Every CTA location on every agent site offers the self-serve
-// build and the consultation side by side - see DECISIONS.md in apolloclaw2. The price
-// is never printed here; the customer sees it in the checkout before paying anything.
+// One path, everywhere: a discovery call. The self-serve build button that used to sit beside it was
+// removed Dec 28 2026, on David's call.
 //
-// The primary button inverts on the dark sections. The brand navy is too close to the
+// The button inverts on the dark sections. The brand navy is too close to the
 // near-black navy ground to read as a button there, so on dark it becomes the light tint
 // carrying deep-navy text. On light grounds it is the brand navy carrying white.
 
@@ -17,43 +16,26 @@ const pad: Record<Size, string> = {
 
 const base = "inline-block rounded font-semibold transition";
 
-const primaryOnDark = `${base} bg-brand-tint text-ground hover:bg-[#9BAFE1]`;
-const primaryOnLight = `${base} bg-brand text-white hover:bg-brand-dark`;
+const onDark = `${base} bg-brand-tint text-ground hover:bg-[#9BAFE1]`;
+const onLight = `${base} bg-brand text-white hover:bg-brand-dark`;
 
-const secondaryOnDark = `${base} bg-transparent text-white border border-white/50 hover:bg-white/10 hover:border-white`;
-const secondaryOnLight = `${base} bg-transparent text-ink border border-ink/25 hover:bg-ink/5 hover:border-ink/50`;
-
-export function CtaPair({
-  size = "md",
-  on = "dark",
-  className = "",
-}: {
-  size?: Size;
-  on?: "dark" | "light";
-  className?: string;
-}) {
-  const dark = on === "dark";
+export function BookCall({ size = "md", on = "dark" }: { size?: Size; on?: "dark" | "light" }) {
   return (
-    <div className={`flex justify-center gap-4 flex-wrap ${className}`}>
-      <a href={BUILD_LINK} className={`${dark ? primaryOnDark : primaryOnLight} ${pad[size]}`}>
-        Build Your Agent
-      </a>
-      <a
-        href={DEMO_LINK}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={`${dark ? secondaryOnDark : secondaryOnLight} ${pad[size]}`}
-      >
-        Schedule Your Consultation
-      </a>
-    </div>
+    <a
+      href={DISCOVERY_CALL_LINK}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`${on === "dark" ? onDark : onLight} ${pad[size]}`}
+    >
+      Book a Discovery Call
+    </a>
   );
 }
 
 /** The closing section every interior page ends on. */
 export function ClosingCta({
   heading = "Ready to Meet Your AI Sales Agent?",
-  body = "Build your agent online in about fifteen minutes, or schedule a 30-minute consultation and we will show you exactly how it would be configured for your sales motion.",
+  body = "Book a discovery call and we will show you exactly how it would be configured for your sales motion.",
 }: {
   heading?: string;
   body?: string;
@@ -68,7 +50,7 @@ export function ClosingCta({
         <p className="text-lg md:text-xl text-gray-200 mb-10 leading-relaxed max-w-3xl mx-auto">
           {body}
         </p>
-        <CtaPair size="lg" on="dark" />
+        <BookCall size="lg" on="dark" />
       </div>
     </section>
   );

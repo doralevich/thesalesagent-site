@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { BUILD_LINK, DEMO_LINK, NAV_LINKS, AUDIENCES, PARENT_SITE, SITE_NAME } from "@/lib/site";
+import { DISCOVERY_CALL_LINK, NAV_LINKS, AUDIENCES, PARENT_SITE, SITE_NAME } from "@/lib/site";
 
 // Wide header: a thin utility bar over a roomy main row. Wordmark left, mono uppercase
-// links centred, the build CTA right. The links are deliberately far apart and small -
+// links centred, the booking button right. The links are deliberately far apart and small -
 // the bar reads as chrome, and the one green button is the only thing competing for a
 // click.
 
@@ -37,8 +37,13 @@ export default function Nav() {
         </nav>
 
         <div className="nav-cta">
-          <a href={BUILD_LINK} className="btn-brand btn-sm">
-            Build My Agent
+          <a
+            href={DISCOVERY_CALL_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-brand btn-sm"
+          >
+            Book a Discovery Call
           </a>
         </div>
 
@@ -72,17 +77,14 @@ export default function Nav() {
               {a.label}
             </Link>
           ))}
-          <a href={BUILD_LINK} className="btn-brand nav-drawer-cta" onClick={() => setOpen(false)}>
-            Build My Agent
-          </a>
           <a
-            href={DEMO_LINK}
+            href={DISCOVERY_CALL_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-ghost nav-drawer-cta"
+            className="btn-brand nav-drawer-cta"
             onClick={() => setOpen(false)}
           >
-            Schedule a Consultation
+            Book a Discovery Call
           </a>
         </div>
       )}
