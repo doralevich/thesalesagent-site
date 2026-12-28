@@ -5,7 +5,7 @@ export const SITE_NAME = "The Sales Agent";
 
 /** The one call to action, everywhere: "Book a Discovery Call". The self-serve "Build Your Agent"
  *  link was removed Dec 28 2026 (David: clients do not register and build online). */
-export const DISCOVERY_CALL_LINK = "https://cal.com/therealdaveo/dbdo-consultation";
+export const DISCOVERY_CALL_LINK = "https://apolloclaw.ai/book";
 
 export const PARENT_SITE = "https://apolloclaw.ai";
 export const CONTACT_EMAIL = "hello@apolloclaw.ai";

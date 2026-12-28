@@ -87,7 +87,7 @@ const SECTIONS: LegalSection[] = [
         kind: "bullets",
         items: [
           `Apollo Claw (${PARENT_SITE}) is where clients set up and use their agent. The questionnaire, the checkout, and the account all live there, and everything you enter is covered by the Apollo Claw privacy policy rather than this one.`,
-          "Cal.com is where a discovery call is booked. What you enter to book a call is handled by Cal.com, and by Apollo Claw as the recipient of the booking.",
+          "A discovery call is booked on Apollo Claw's website, on a calendar run by Cal.com. What you enter to book a call is handled by Cal.com, and by Apollo Claw as the recipient of the booking.",
         ],
       },
     ],
