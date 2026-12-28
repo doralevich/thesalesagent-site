@@ -51,7 +51,7 @@ export default function Page() {
               <div className="bg-cream rounded p-6">
                 <h2 className="font-bold text-ink mb-2">Email</h2>
                 <p className="text-sm text-gray-600 leading-relaxed mb-4">
-                  Questions about tool compatibility, scope, or pricing. We answer these
+                  Questions about tool compatibility or scope. We answer these
                   ourselves.
                 </p>
                 <a

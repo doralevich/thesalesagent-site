@@ -187,10 +187,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* INVESTMENT */}
+        {/* GETTING STARTED */}
         <section id="pricing" className="grid-dark-section py-20">
           <div className="max-w-6xl mx-auto px-6 text-center">
-            <Label on="dark">Investment</Label>
+            <Label on="dark">Getting Started</Label>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
               Built for People Who Need More Than Another Sequencer
             </h2>

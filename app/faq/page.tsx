@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "CRM compatibility, setup time, whether it sends without you, spam and deliverability, pricing approvals, cost, and where The Sales Agent stops.",
+    "CRM compatibility, whether it sends without you, spam and deliverability, pricing approvals, and where The Sales Agent stops.",
   path: "/faq",
   keywords: [
     "sales AI FAQ",
-    "sales AI cost",
     "CRM AI compatibility",
-    "AI agent setup time",
   ],
 });
 

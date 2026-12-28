@@ -140,8 +140,4 @@ export const FAQS = [
     q: "Does it replace an SDR?",
     a: "It replaces the part of the job that is research and typing. Most teams find the same people run a bigger territory rather than the team getting smaller, because the constraint was never how many emails could be sent.",
   },
-  {
-    q: "What does it cost?",
-    a: "It depends on your CRM, your sales stack and your volume. Book a discovery call and we will scope it with you.",
-  },
 ];
