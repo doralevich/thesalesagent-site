@@ -13,14 +13,14 @@ export const metadata: Metadata = {
 
 // TERMS FOR THIS WEBSITE, and deliberately nothing more.
 //
-// This site sells nothing directly: every CTA hands off to Apollo Claw, where the purchase, the
+// This site sells nothing directly: every CTA books a discovery call with Apollo Claw, where the
 // account and the service relationship live. So these terms cover reading these pages, and say
-// plainly that buying an agent is a separate agreement made there. They are NOT a substitute for
+// plainly that having an agent built is a separate agreement made there. They are NOT a substitute for
 // a customer agreement, and the "What you are agreeing to" section says so rather than implying
 // this page governs the product.
 //
 // The boundary section is written for THIS product's actual failure mode, and it is not the // one the other sites have. Every other role agent fails quietly: a bad draft gets edited before // anyone outside sees it. This one writes to strangers under the customer's name and at volume, // so its failure is public, it lands on the customer's domain and reputation, and it can break // sending law rather than just being embarrassing. // // So this section says two things plainly: the customer is the sender and carries the compliance // obligations that come with that, and the agent will not fabricate the things that make cold // outreach convert (claimed customers, invented urgency, a mutual connection that does not // exist). Both mirror what is already enforced inside the product: the outbound rules and the // approval line are collected at setup in lib/salesIntake.ts, and the sales persona in // apolloclaw2 names deceptive claims, spam tactics and fake urgency as out of bounds. // // Not reviewed by a lawyer, and governing law is asserted from the business address rather than // on advice. Have counsel read this before relying on it.
-const EFFECTIVE = "December 28, 2026";
+const EFFECTIVE = "December 30, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -41,7 +41,7 @@ const SECTIONS: LegalSection[] = [
       },
       {
         kind: "prose",
-        text: `Building, buying, and using ${SITE_NAME} happens on Apollo Claw at ${PARENT_SITE}. That is a separate relationship, governed by the terms and the order you agree to there at the time of purchase, together with any written agreement signed with Apollo Claw. Nothing on this page changes those, and nothing on this page creates a contract to supply an agent.`,
+        text: `${SITE_NAME} is built and run by Apollo Claw (${PARENT_SITE}). Becoming a client starts with a discovery call and is a separate relationship, governed by the Apollo Claw terms and any written agreement you sign with Apollo Claw. Nothing on this page changes those, and nothing on this page creates a contract to supply an agent.`,
       },
     ],
   },
@@ -57,7 +57,7 @@ const SECTIONS: LegalSection[] = [
         items: [
           "Descriptions of capability describe what the agent is built to do, not a guarantee of any particular result in your business.",
           "Any figures, timeframes, or example outcomes are illustrative. Results depend on your market, your data, your systems, and how you use the agent.",
-          "Pricing and features shown here can change. The price that binds is the one shown at checkout on Apollo Claw.",
+          "Features described here can change. Your scope and price are the ones you agree with Apollo Claw, not anything on this site.",
         ],
       },
     ],
@@ -111,7 +111,7 @@ const SECTIONS: LegalSection[] = [
       },
       {
         kind: "prose",
-        text: "To the extent the law allows, Apollo Claw is not liable for indirect or consequential loss arising from your use of this website, including lost profits or lost business. Nothing here limits liability that cannot be limited by law, including for fraud or for death or personal injury caused by negligence. Liability for the product itself is dealt with in the agreement you enter at the time of purchase, not here.",
+        text: "To the extent the law allows, Apollo Claw is not liable for indirect or consequential loss arising from your use of this website, including lost profits or lost business. Nothing here limits liability that cannot be limited by law, including for fraud or for death or personal injury caused by negligence. Liability for the product itself is dealt with in your agreement with Apollo Claw, not here.",
       },
     ],
   },
@@ -140,7 +140,7 @@ export default function Page() {
     <LegalDoc
       title="Terms of Use"
       effective={EFFECTIVE}
-      intro="These terms cover this website. Buying and using the agent itself happens on Apollo Claw and is governed by the agreement you make there."
+      intro="These terms cover this website. The agent itself is covered by your separate agreement with Apollo Claw."
       sections={SECTIONS}
     />
   );

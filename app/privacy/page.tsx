@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 //
 // Not reviewed by a lawyer. It is accurate as a description of the site; have counsel read it
 // before relying on it as a legal instrument.
-const EFFECTIVE = "December 28, 2026";
+const EFFECTIVE = "December 30, 2026";
 
 const SECTIONS: LegalSection[] = [
   {
@@ -86,7 +86,7 @@ const SECTIONS: LegalSection[] = [
       {
         kind: "bullets",
         items: [
-          `Apollo Claw (${PARENT_SITE}) is where clients set up and use their agent. The questionnaire, the checkout, and the account all live there, and everything you enter is covered by the Apollo Claw privacy policy rather than this one.`,
+          `Apollo Claw (${PARENT_SITE}) is where you book a call and where clients use their agent. Everything you enter there is covered by the Apollo Claw privacy policy rather than this one.`,
           "A discovery call is booked on Apollo Claw's website, on a calendar run by Cal.com. What you enter to book a call is handled by Cal.com, and by Apollo Claw as the recipient of the booking.",
         ],
       },
